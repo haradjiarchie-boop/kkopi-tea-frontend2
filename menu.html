@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="favicon.png">
+  <title>Menu — KKŌPi.Tea</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav" data-testid="site-nav">
+    <a href="index.html" class="brand" data-testid="nav-brand">
+      <span class="brand-mark">KK</span><span class="brand-rest">ŌPi.Tea</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" data-testid="nav-home">Home</a>
+      <a href="menu.html" class="active" data-testid="nav-menu">Menu</a>
+      <a href="cart.html" data-testid="nav-cart">
+        Cart <span class="cart-badge" id="cart-badge" data-testid="cart-badge">0</span>
+      </a>
+      <a href="about.html" data-testid="nav-about">About</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <header class="page-head">
+      <p class="eyebrow">The Menu</p>
+      <h1 class="display">Pick your poison.</h1>
+      <p class="lede">Every drink is hand-shaken to order. Most come in Solo (12oz) and Jumbo (16oz).</p>
+    </header>
+
+    <div class="menu-toolbar">
+      <div class="chips" id="category-chips" data-testid="category-chips"></div>
+      <input id="menu-search" class="search" type="search" placeholder="Search drinks…" data-testid="menu-search" />
+    </div>
+
+    <section id="menu-root" class="menu-root" data-testid="menu-root">
+      <p class="loading mono">Loading menu…</p>
+    </section>
+  </main>
+
+  <a class="fab" href="cart.html" data-testid="cart-fab">
+    View cart <span id="fab-count">0</span>
+  </a>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="mono">© KKŌPi.Tea — Sweet. Icy. Affordable.</p>
+      <div class="footer-links">
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="menu.js"></script>
+</body>
+</html>

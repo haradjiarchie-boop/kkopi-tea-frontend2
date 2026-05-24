@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="favicon.png">
+  <title>About — KKŌPi.Tea</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav" data-testid="site-nav">
+    <a href="index.html" class="brand" data-testid="nav-brand">
+      <span class="brand-mark">KK</span><span class="brand-rest">ŌPi.Tea</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html" data-testid="nav-home">Home</a>
+      <a href="menu.html" data-testid="nav-menu">Menu</a>
+      <a href="cart.html" data-testid="nav-cart">
+        Cart <span class="cart-badge" id="cart-badge" data-testid="cart-badge">0</span>
+      </a>
+      <a href="about.html" class="active" data-testid="nav-about">About</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <header class="page-head">
+      <p class="eyebrow">Our Story</p>
+      <h1 class="display">Good coffee, <em>better mornings</em>.</h1>
+    </header>
+
+    <section class="about-grid">
+      <article>
+        <h2>Where it began</h2>
+        <p>KKŌPi.Tea started as a tiny window in a busy neighborhood — one espresso machine, two friends, and an obsession with making the perfect cup. We grew, but the rule never changed: every drink is fresh, every smile is real.</p>
+      </article>
+      <article>
+        <h2>What we brew</h2>
+        <p>From Shiro Series lattes to vibrant fruit teas and chewy pearl drinks — we mix classic café technique with playful Filipino flavors. No premix shortcuts, ever.</p>
+      </article>
+      <article>
+        <h2>Why "affordable" is in our DNA</h2>
+        <p>Good coffee shouldn't be a luxury. We keep our prices honest so you can make us a daily ritual, not an occasional splurge.</p>
+      </article>
+      <article>
+        <h2>Where we're headed</h2>
+        <p>More cups. More stores. More mornings spent with the people we love. Thanks for being part of it.</p>
+      </article>
+    </section>
+
+    <section class="values">
+      <h2 class="section-title">What we stand for</h2>
+      <div class="value-row">
+        <div class="value">
+          <span class="value-num mono">01</span>
+          <h3>Fresh, every time</h3>
+          <p>Hand-shaken to order. No shortcuts.</p>
+        </div>
+        <div class="value">
+          <span class="value-num mono">02</span>
+          <h3>Fair pricing</h3>
+          <p>Premium ingredients, neighborhood prices.</p>
+        </div>
+        <div class="value">
+          <span class="value-num mono">03</span>
+          <h3>Local at heart</h3>
+          <p>Filipino flavors, supporting local roasters.</p>
+        </div>
+      </div>
+    </section>
+
+     <section class="demo-reel">
+      <h2 class="section-title">See us in action</h2>
+      <p class="section-desc">Watch how we hand-shake our signature teas and pull the perfect espresso shots.</p>
+      
+      <div class="video-container">
+        <iframe 
+          src="https://www.youtube.com/embed/YOUR_VIDEO_ID" 
+          title="KKŌPi.Tea Demo Reel" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+          referrerpolicy="strict-origin-when-cross-origin" 
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="mono">© KKŌPi.Tea — Sweet. Icy. Affordable.</p>
+      <div class="footer-links">
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
